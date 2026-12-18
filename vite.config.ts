@@ -6,10 +6,10 @@ import remarkDirective from "remark-directive";
 import remarkFrontmatter from "remark-frontmatter";
 import remarkGfm from "remark-gfm";
 import { defineConfig } from "vite";
-import { blogPostsGenerator, blogPostsStaticAssetCopy } from "./config/blog-posts-plugin";
-import { guidesGenerator } from "./config/guides-plugin";
-import { remarkAdmonition } from "./src/theme/admonition/remark-admonition";
-import { rehypeMdxPrism } from "./src/theme/prisma/rehype-mdx-prism";
+import { blogPostsGenerator, blogPostsStaticAssetCopy } from "./config/blog-posts-plugin.ts";
+import { guidesGenerator } from "./config/guides-plugin.ts";
+import { remarkAdmonition } from "./src/theme/admonition/remark-admonition.ts";
+import { rehypeMdxPrism } from "./src/theme/prisma/rehype-mdx-prism.ts";
 
 export default defineConfig({
   plugins: [

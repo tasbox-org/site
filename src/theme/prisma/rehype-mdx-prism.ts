@@ -3,7 +3,7 @@ import { refractor } from "refractor";
 import lua from "refractor/lua";
 import type { Node, Parent } from "unist";
 import { visit } from "unist-util-visit";
-import { moonjuice } from "./moonjuice";
+import { moonjuice } from "./moonjuice.ts";
 
 refractor.register(lua);
 refractor.register(moonjuice);
