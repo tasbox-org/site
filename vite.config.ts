@@ -37,6 +37,7 @@ export default defineConfig({
           observability: {
             enabled: true,
           },
+          previews: {}
         },
       },
     }),
