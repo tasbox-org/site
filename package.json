@@ -34,7 +34,7 @@
     "@types/lodash": "^4.17.24",
     "@types/mdast": "^4.0.4",
     "@types/node": "^25.6.0",
-    "nitro": "^3.0.260429-beta",
+    "nitro": "^3.0.261211-rc",
     "postcss-custom-media": "^12.0.1",
     "postcss-dark-theme-class": "^2.0.0",
     "postcss-load-config": "^6.0.1",
@@ -47,5 +47,9 @@
     "vite": "^8.4.4",
     "vite-plugin-static-copy": "^3.2.0",
     "wrangler": "^4.85.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261216.1": true
   }
 }
