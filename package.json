@@ -9,10 +9,9 @@
   "dependencies": {
     "@mdx-js/mdx": "^3.1.1",
     "@mdx-js/rollup": "^3.1.1",
-    "@solidjs/meta": "^0.29.4",
-    "@solidjs/router": "^0.15.0",
-    "@solidjs/start": "^2.0.0-alpha.2",
-    "@tasbox-org/docs": "^1.2.0",
+    "@solidjs/router": "^1.0.3",
+    "@solidjs/start": "^2.2.5",
+    "@tasbox-org/docs": "^1.3.0",
     "fuse.js": "^7.3.0",
     "hast-util-to-html": "^9.0.5",
     "hast-util-to-string": "^3.0.1",
@@ -22,13 +21,12 @@
     "remark-directive": "^4.0.0",
     "remark-frontmatter": "^5.0.0",
     "remark-gfm": "^4.0.1",
-    "solid-js": "^1.9.5",
     "solid-markdown": "^2.1.1",
     "solid-mdx": "^0.0.7",
     "unist-util-visit": "^5.0.0"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.13",
@@ -36,7 +34,7 @@
     "@types/lodash": "^4.17.24",
     "@types/mdast": "^4.0.4",
     "@types/node": "^25.6.0",
-    "nitro": "^3.0.260429-beta",
+    "nitro": "^3.0.261211-rc",
     "postcss-custom-media": "^12.0.1",
     "postcss-dark-theme-class": "^2.0.0",
     "postcss-load-config": "^6.0.1",
@@ -46,8 +44,12 @@
     "tsx": "^4.21.0",
     "typescript": "^6.0.3",
     "vfile-matter": "^5.0.1",
-    "vite": "^7.3.1",
+    "vite": "^8.4.4",
     "vite-plugin-static-copy": "^3.2.0",
     "wrangler": "^4.85.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261216.1": true
   }
 }
